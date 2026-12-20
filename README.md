@@ -11,6 +11,8 @@ This project is an independent implementation of published RAG-evaluation method
 
 **Try the citation check as a tool:** [zoebnomi-mcp](https://github.com/zoeb-nomi/zoebnomi-mcp) packages it as a free, read-only MCP server at `https://mcp.zoebnomi.com/mcp`. It decides wrong-document and wrong-passage citations without a model call and hands the rest to this harness's judge prompt.
 
+**Use the data directly:** the v0.3 set is on Hugging Face as [`zoeb-nomi-hf/crosssource`](https://huggingface.co/datasets/zoeb-nomi-hf/crosssource), with the 45 opinions split into the passages the labels refer to, so it loads with `load_dataset` and no clone.
+
 ## Headline results (v0.1)
 
 **Human–judge agreement: 100% (15/15)** on a blind, stratified sample of the LLM judge's citation-precision verdicts — the number that determines whether any of the other numbers can be trusted ([details](results/judge_agreement.md)).
